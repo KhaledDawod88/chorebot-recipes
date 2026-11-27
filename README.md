@@ -1,4 +1,4 @@
-# automation-recipes
+# chorebot-recipes
 
 Five small scripts that remove boring office chores. Each one is a single file you can read in two minutes.
 
